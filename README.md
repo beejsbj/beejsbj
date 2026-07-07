@@ -1,20 +1,8 @@
-## Hi there 👋
+### Hi, I'm Burooj — Senior Frontend Developer
 
-### Support My Work
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/beejsbj)
+Frontend-focused full-stack developer, 4+ years, based in Toronto. I build production Web3/e-commerce frontends (Vue/Nuxt, React/Next, TypeScript), design systems from scratch, and AI-native tooling for my own workflow.
 
-
-<!--
-**beejsbj/beejsbj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building **[chat-scrobbler](https://github.com/beejsbj/chat-scrobbler)** — a self-owned, searchable archive of every AI conversation I have, exposed to agents over MCP.
+- 🎨 Recent client work: a Nostr/Lightning decentralized commerce frontend ([Conduit Market](https://alpha.conduit.market/)) and 3 years leading frontend for a Web3 oracle ecosystem ([API3](https://ecosystem.api3.org/)).
+- 🌱 Studying Computer Science (Thompson Rivers University, in progress).
+- 📫 [burooj.dev](https://burooj.dev) · [LinkedIn](https://www.linkedin.com/in/boroujrashid/) · burooj.bj@gmail.com
